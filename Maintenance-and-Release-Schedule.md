@@ -23,11 +23,11 @@ Version                     | Date
 ----------------------------|-----------
 Feature freeze              | 2016-12-08
 beta1                       | 2016-12-09
-beta2                       | 2016-01-12
-rc1                         | 2016-02-02
-Final packages              | 2016-02-16
-Public announcement         | 2016-02-23
-9.2.1                       | 2016-03-23
+beta2                       | 2017-01-12
+rc1                         | 2017-02-02
+Final packages              | 2017-02-16
+Public announcement         | 2017-02-23
+9.2.1                       | 2017-03-23
 
 #### ownCloud 9.1.0
 
