@@ -4,8 +4,6 @@ We recommend enabling encryption before running the tests. The encryption app wo
 | ------------- |:-------------:| -----------------:|:-----------------|:-------------------------------|:----------------|:----------|
 | 1.1             | Short         | Login             | Case sensitive   | It is possible to login        | [login.feature](https://github.com/owncloud/acceptance-testing/blob/master/features/login.feature) | |
 | 1.2             | Short         | Login             | Wrong credentials| An alert message is displayed  | | |
-
-
 | 1.5             | Short         | Login             |Change the storage using the different options | The storage is changed | |
 | 2.1             | Short         | Upload            | Upload a file     | File gets uploaded to OC        | | |
 | 2.2             | Short         | Upload            | Drag and drop     | File gets uploaded to OC        | | |
