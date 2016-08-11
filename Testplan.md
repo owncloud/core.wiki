@@ -4,6 +4,8 @@ We recommend enabling encryption before running the tests. The encryption app wo
 | ------------- |:-------------:| -----------------:|:-----------------|:-------------------------------|:----------------|:----------|
 | 1.1             | Short         | Login             | Case sensitive   | It is possible to login        | [login.feature](https://github.com/owncloud/acceptance-testing/blob/master/features/login.feature) | |
 | 1.2             | Short         | Login             | Wrong credentials| An alert message is displayed  | | |
+| 1.3             | Short         | Login             |Change of passwords|We can log in with the new one | | |
+| 1.4             | Short         | Login             |Passwords that include special characters |We can log in | | |
 | 1.5             | Short         | Login             |Change the storage using the different options | The storage is changed | |
 | 2.1             | Short         | Upload            | Upload a file     | File gets uploaded to OC        | | |
 | 2.2             | Short         | Upload            | Drag and drop     | File gets uploaded to OC        | | |
@@ -12,7 +14,7 @@ We recommend enabling encryption before running the tests. The encryption app wo
 | 2.5             | Short         | Upload            | Upload a file that already exists | An alert message is displayed | | |
 | 2.6              | Short         | Upload            | Upload a file that already exists, select suggest name |The file gets upload with a new name | | |
 | 2.7             | Short         | Upload            | Upload a file that already exists, selec cancel | The file is not upload | | |
-| 2.8            | Short         | Upload            | Upload a file taht already exists, select replace | The file available on the server is replaced with the new one | | |
+| 2.8            | Short         | Upload            | Upload a file that already exists, select replace | The file available on the server is replaced with the new one | | |
 | 2.9            | Short         | Upload            | File size        | After uploading a new file, its size is shown on MB | | |
 | 2.10            | Short         | Upload            | Files whose names include special characters | Files get uploaded | | |
 | 2.11           | Short          | Upload            | Upload files to a subfolder | Files get uploaded | | |
