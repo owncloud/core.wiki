@@ -6,3 +6,6 @@
 
 ### File App
 * Share Link can be copied to the clipboard [owncloud/core#25418](https://github.com/owncloud/core/pull/25418)
+
+### Dav App
+* CalDAV calendar public sharing [owncloud/core#25351](https://github.com/owncloud/core/pull/25351)
