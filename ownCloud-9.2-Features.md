@@ -1,5 +1,7 @@
 ### General
 
+* Allows users to add the app to the Android homescreen [owncloud/core#25438](https://github.com/owncloud/core/pull/25438)
+
 ### Filesystem
 
 * Ability to exclude folders from being processed, like snapshot folders: [owncloud/core#19235](https://github.com/owncloud/core/pull/19235)
