@@ -11,3 +11,6 @@
 
 ### Dav App
 * CalDAV calendar public sharing [owncloud/core#25351](https://github.com/owncloud/core/pull/25351)
+
+### Minor changes
+* status.php now returns whether an instance requires a DB update: https://github.com/owncloud/core/pull/26209
