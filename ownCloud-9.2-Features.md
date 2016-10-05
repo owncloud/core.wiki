@@ -13,4 +13,7 @@
 * CalDAV calendar public sharing [owncloud/core#25351](https://github.com/owncloud/core/pull/25351)
 
 ### Minor changes
-* status.php now returns whether an instance requires a DB update: https://github.com/owncloud/core/pull/26209
+* status.php now returns whether an instance requires a DB update: [owncloud/core#26209](https://github.com/owncloud/core/pull/26209)
+
+### For developers
+* Added first login event: [owncloud/core#26206](https://github.com/owncloud/core/pull/26206)
