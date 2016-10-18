@@ -7,11 +7,17 @@
 * Ability to exclude folders from being processed, like snapshot folders: [owncloud/core#19235](https://github.com/owncloud/core/pull/19235)
 
 ### File App
+
 * Share Link can be copied to the clipboard [owncloud/core#25418](https://github.com/owncloud/core/pull/25418)
 * Use chunking in web upload [owncloud/core#26306](https://github.com/owncloud/core/pull/26306)
 
 ### Dav App
+
 * CalDAV calendar public sharing [owncloud/core#25351](https://github.com/owncloud/core/pull/25351)
+
+### Sharing
+
+* Ability to endorse password protection for share links: [owncloud/core#26376](https://github.com/owncloud/core/pull/26376)
 
 ### Minor changes
 * status.php now returns whether an instance requires a DB update: [owncloud/core#26209](https://github.com/owncloud/core/pull/26209)
