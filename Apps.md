@@ -39,12 +39,14 @@ There are many apps available for the web interface to be installed with only so
   * [CardDAV-Sync (Android)](https://play.google.com/store/apps/details?id=org.dmfs.carddav.Sync), proprietary
   * [DAVdroid (Android)](https://play.google.com/store/apps/details?id=at.bitfire.davdroid), [open source](https://davdroid.bitfire.at)
   * [Outlook DAV Client (Windows)](http://www.outlookdav.com/), proprietary
+  * [Outlook CalDav Synchronizer (Windows)](https://github.com/aluxnimm/outlookcaldavsynchronizer), open source
 * **[Calendar](http://github.com/owncloud/calendar)** (CalDAV)
   * works with native Calendar apps on iOS, Sailfish OS (Jolla), Firefox OS and GNOME
   * Thunderbird needs the [Lightning calendar addon](https://addons.mozilla.org/en-US/thunderbird/addon/lightning/)
   * [CalDAV-Sync (Android)](https://play.google.com/store/apps/details?id=org.dmfs.caldav.lib), proprietary
   * [DAVdroid (Android)](https://play.google.com/store/apps/details?id=at.bitfire.davdroid), [open source](https://davdroid.bitfire.at)
   * [Outlook DAV Client (Windows)](http://www.outlookdav.com/), proprietary
+  * [Outlook CalDav Synchronizer (Windows)](https://github.com/aluxnimm/outlookcaldavsynchronizer), open source
 * **[Tasks](http://github.com/owncloud/tasks)** (CalDAV)
   * works with the native iOS Reminders app
   * [Task Sync - To-Do List (Android)](https://play.google.com/store/apps/details?id=de.luhmer.tasksync)
