@@ -17,7 +17,7 @@
 **2.0**  | 2011-10-11     | 2012-01     | *-*                     | **End of Life**
 **1.0**  | 2010-06-24     | 2011-10     | *-*                     | **End of Life**
 
-#### ownCloud 9.2.0
+#### ownCloud 10.0.0
 
 Version                     | Date
 ----------------------------|-----------
@@ -27,7 +27,7 @@ beta2                       | 2017-01-12
 rc1                         | 2017-02-02
 Final packages              | 2017-02-16
 Public announcement         | 2017-02-23
-9.2.1                       | 2017-03-23
+10.0.1                      | 2017-03-23
 
 * **Feature freeze** All new features have to be merged by then. Please submit your pull requests as soon as possible so that the reviewers have time to review and to give you feedback. I
 * **Beta release** Only important bugfixes are allowed from now on.
