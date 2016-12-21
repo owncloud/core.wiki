@@ -21,7 +21,10 @@
 * Ability to endorse password protection for share links: [owncloud/core#26376](https://github.com/owncloud/core/pull/26376)
 
 ### Minor changes
+
 * status.php now returns whether an instance requires a DB update: [owncloud/core#26209](https://github.com/owncloud/core/pull/26209)
+* provisioning API now also returns the user's home path: [owncloud/core#26850](https://github.com/owncloud/core/issues/26850)
 
 ### For developers
+
 * Added first login event: [owncloud/core#26206](https://github.com/owncloud/core/pull/26206)
