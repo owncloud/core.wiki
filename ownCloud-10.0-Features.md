@@ -12,6 +12,11 @@
 * Use chunking in web upload [owncloud/core#26306](https://github.com/owncloud/core/pull/26306)
 * Display version sizes in versions panel [owncloud/core#26511](https://github.com/owncloud/core/pull/26511)
 
+### External storage
+
+* "Local" storage type can now be disabled by sysadmin in config.php [owncloud/core#26653](https://github.com/owncloud/core/issues/26653)
+* External storage backends must use [core external storage API](https://doc.owncloud.org/server/9.2/developer_manual/app/extstorage.html) to work without "files_external" [owncloud/core#18160](https://github.com/owncloud/core/issues/18160)
+
 ### Dav App
 
 * CalDAV calendar public sharing [owncloud/core#25351](https://github.com/owncloud/core/pull/25351)
