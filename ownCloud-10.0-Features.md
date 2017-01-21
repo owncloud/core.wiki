@@ -1,6 +1,7 @@
 ### General
 
 * Allows users to add the app to the Android homescreen [owncloud/core#25438](https://github.com/owncloud/core/pull/25438)
+* Compatible with PHP 7.1 [owncloud/core#25436](https://github.com/owncloud/core/pull/25346)
 
 ### Filesystem
 
