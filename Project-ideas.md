@@ -1,3 +1,5 @@
+# We will kick off GSoC 2017 soon!
+
 Note: you are welcome to email the mentors of the projects for more information, but please add in cc the full list of mentors and do not send distinct emails to each of them. 
 
 ## Coding
