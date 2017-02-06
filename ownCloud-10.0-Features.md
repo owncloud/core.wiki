@@ -34,3 +34,4 @@
 ### For developers
 
 * Added first login event: [owncloud/core#26206](https://github.com/owncloud/core/pull/26206)
+* Added postLogout hook: [owncloud/core#27048](https://github.com/owncloud/core/pull/27048)
