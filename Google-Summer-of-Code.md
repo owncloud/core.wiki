@@ -13,8 +13,18 @@ Here is a list of projects we suggest (GSoC projects are restricted to coding):
 ## ownCloud coordinators
 
 * Thomas Müller ([@DeepDiver1975](https://github.com/DeepDiver1975))
+* Steffan Kremer
 
-### 2016  (current)
+### 2017 (current)
+ownCloud has been accepted as project in GSOC 2016, some ideas which have mentors are:
+
+| Title | Description | Required knowledge | Difficulty level | Potential mentors |
+|-------|-------------|--------------------|------------------|-------------------|
+| Gallery view in files app | Kill gallery app and provide view extensions to the files app | JS | :eight: | Vincent, Felix |
+| DropBox v2 integration | We are currently using v1 DropBox API with will be EOL in June 2017 | PHP | :eight: | |
+
+
+### 2016
 ownCloud has been accepted as project in GSOC 2016, some ideas which have mentors are:
 
 | Title | Description | Required knowledge | Difficulty level | Potential mentors |
