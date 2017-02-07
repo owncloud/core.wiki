@@ -16,7 +16,7 @@ Here is a list of projects we suggest (GSoC projects are restricted to coding):
 * Steffan Kremer
 
 ### 2017 (current)
-ownCloud has been accepted as project in GSOC 2016, some ideas which have mentors are:
+ownCloud has been accepted as project in GSOC 2017, some ideas which have mentors are:
 
 | Title | Description | Required knowledge | Difficulty level | Potential mentors |
 |-------|-------------|--------------------|------------------|-------------------|
