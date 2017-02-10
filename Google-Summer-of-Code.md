@@ -13,7 +13,7 @@ Here is a list of projects we suggest (GSoC projects are restricted to coding):
 ## ownCloud coordinators
 
 * Thomas Müller ([@DeepDiver1975](https://github.com/DeepDiver1975))
-* Steffan Kremer
+* Stefan Kremer
 
 ### 2017 (current)
 ownCloud has been accepted as project in GSOC 2017, some ideas which have mentors are:
