@@ -2,7 +2,8 @@
 
 * Allows users to add the app to the Android homescreen [owncloud/core#25438](https://github.com/owncloud/core/pull/25438)
 * Compatible with PHP 7.1 [owncloud/core#25436](https://github.com/owncloud/core/pull/25346)
-* MySQL 4-byte UTF8 support (utf8mb4 for e.g. Emoticons) owncloud/core#17978](https://github.com/owncloud/core/pull/17978)
+* MySQL 4-byte UTF8 support (utf8mb4 for e.g. Emoticons) [owncloud/core#17978](https://github.com/owncloud/core/pull/17978)
+* Admin and personal pages are now merged together into a single "Settings" entry - [owncloud/core#26449](https://github.com/owncloud/core/pull/26449)
 
 ### Filesystem
 
