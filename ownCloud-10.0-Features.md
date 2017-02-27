@@ -4,6 +4,7 @@
 * Compatible with PHP 7.1 [owncloud/core#25436](https://github.com/owncloud/core/pull/25346)
 * MySQL 4-byte UTF8 support (utf8mb4 for e.g. Emoticons) [owncloud/core#17978](https://github.com/owncloud/core/pull/17978)
 * Admin, personal pages and app management are now merged together into a single "Settings" entry - [owncloud/core#26449](https://github.com/owncloud/core/pull/26449)
+* Also allow using email address for password recovery: [owncloud/core#27168](https://github.com/owncloud/core/pull/27168)
 
 ### Filesystem
 
