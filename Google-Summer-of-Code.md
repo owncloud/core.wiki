@@ -25,7 +25,7 @@ ownCloud has been accepted as project in GSOC 2017, some ideas which have mentor
 | [Fast LAN file sync](https://github.com/owncloud/client/issues/203) | Take advantage of sync clients being in the same local network, allowing faster sync times and reducing the server workload. | C++, Computer Networks | :eight: | |
 | [Screenshot sharing service](https://github.com/rage311/ocss) | Some community contributors have developed already plugins for the ownCloud client to allow fast screenshot sharing. An integration on the client itself would ease the process forgetting about plugins.| C++ | :five: | |
 | Desktop sync client [**integrations**](https://github.com/owncloud/client/issues/455#issuecomment-266735590) with OSS APIs | Modern OSS offer APIs to integrate cloud services with their file explorers, enabling a much nicer user experience of use and feedback. | C++ | :seven: | |
-| Security App | Addressing BruteForceAttacs, FileChanges on Core, 404 Detection, TOTP-MFA, Strong PW enforcement | PHP | :eight: | Stefan, tba |
+| Security App | Addressing BruteForceAttacs, FileChanges on Core, 404 Detection, TOTP-MFA, Strong PW enforcement | PHP | :eight: | Peter |
 | iOS App improvements | integrate 3rd Party Password Managers | C++ | :five: | |
 
 
