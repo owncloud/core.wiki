@@ -5,7 +5,6 @@ Note: you are welcome to email the mentors of the projects for more information,
 
 ## Coding
 * [API Client Libraries](https://github.com/owncloud/core/wiki/Project-ideas#api-client-libraries)
-* [New App Store](https://github.com/owncloud/core/wiki/Project-ideas#new-app-store)
 * [Reference Management App](#wiki-reference-management-app-similar-to-zotero)
 * [ownCloud as backend for web apps](#wiki-owncloud-as-backend-for-web-apps)
 * [Browser extensions for ownCloud](#browser-extensions-for-owncloud)
@@ -35,16 +34,6 @@ Note: you are welcome to email the mentors of the projects for more information,
 * **Knowledge prerequisite:** Knowledge about the said chosen language and about calling REST APIs
 * **Difficulty:** medium
 * **Mentors:** [Vincent Petry (@PVince81)](http://github.com/PVince81)
-
-# New App Store
-* **Brief description:** The current App Store suffers from multiple problems, the biggest being maintainability, ergonomics and duplication. In order to ease app publishing and installation, a new solution should be developed based on Node.js because the traffic is mainly IO intensive. This App Store offers a user signup page and a RESTful API to publish and unpublish apps and retrieve apps and zips. The initial implementation should handle only GitHub but should be extendable by plugins. A [spec is already available](https://github.com/Raydiation/appstore-ng) but can always be adjusted
-
-A testsuite for the API should be created and unit tests should be written using jasmine
-
-* **Expected results:** A RESTful API for managing applications with a web signup for app devs
-* **Knowledge prerequisite:** Node.js, node.js frameworks, RESTful APIs, Git, TDD, BDD, jasmine
-* **Difficulty:** medium
-* **Mentors:** [Bernhard Posselt (@Raydiation)](http://github.com/raydiation)
 
 # Browser extensions for ownCloud
 
