@@ -21,12 +21,11 @@
 
 Version                     | Date
 ----------------------------|-----------
-beta1 (feature freeze)      | 2017-02-24
-beta2                       | 2017-03-10
-rc1                         | 2017-03-24
-Final packages              | 2017-03-29
-Public announcement         | 2017-03-31
-10.0.1                      | 2017-04-28
+beta (feature freeze)       | 2017-03-20
+rc1                         | 2017-04-04
+Final packages              | 2017-04-10
+Public announcement         | 2017-04-17
+10.0.1                      | 2017-05-22
 
 * **Feature freeze** All new features have to be merged by then. Please submit your pull requests as soon as possible so that the reviewers have time to review and to give you feedback. I
 * **Beta release** Only important bugfixes are allowed from now on.
