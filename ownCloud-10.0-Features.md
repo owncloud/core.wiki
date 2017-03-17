@@ -16,6 +16,7 @@
 * Share Link can be copied to the clipboard [owncloud/core#25418](https://github.com/owncloud/core/pull/25418)
 * Use chunking in web upload [owncloud/core#26306](https://github.com/owncloud/core/pull/26306)
 * Display version sizes in versions panel [owncloud/core#26511](https://github.com/owncloud/core/pull/26511)
+* Transfer ownership now works for individual folders [owncloud/core#27343](https://github.com/owncloud/core/pull/27343)
 
 ### External storage
 
