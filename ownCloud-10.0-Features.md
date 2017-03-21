@@ -6,6 +6,7 @@
 * Admin, personal pages and app management are now merged together into a single "Settings" entry - [owncloud/core#26449](https://github.com/owncloud/core/pull/26449)
 * Admin page displays the output of the server's status.php: [owncloud/core#27238](https://github.com/owncloud/core/pull/27238)
 * Also allow using email address for password recovery: [owncloud/core#27168](https://github.com/owncloud/core/pull/27168)
+* Support Redis Cluster: [owncloud/core/26407](https://github.com/owncloud/core/pull/26407)
 
 ### Filesystem
 
