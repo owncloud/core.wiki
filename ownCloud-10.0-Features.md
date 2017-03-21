@@ -18,6 +18,10 @@
 * Display version sizes in versions panel [owncloud/core#26511](https://github.com/owncloud/core/pull/26511)
 * Transfer ownership now works for individual folders [owncloud/core#27343](https://github.com/owncloud/core/pull/27343)
 
+### User management
+
+* Ability to disable users in the users page (enable column first under cog icon) [owncloud/core#27333](https://github.com/owncloud/core/pull/27333)
+
 ### External storage
 
 * "Local" storage type can now be disabled by sysadmin in config.php [owncloud/core#26653](https://github.com/owncloud/core/issues/26653)
