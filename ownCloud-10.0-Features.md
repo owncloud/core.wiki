@@ -35,7 +35,6 @@
 
 ### Sharing
 
-* Ability to endorse password protection for share links: [owncloud/core#26376](https://github.com/owncloud/core/pull/26376)
 * When a recipient moves a file or folder out of a received share, the owner now receives a backup in their trashbin: [owncloud/core#27042](https://github.com/owncloud/core/pull/27042)
 
 ### Minor changes
