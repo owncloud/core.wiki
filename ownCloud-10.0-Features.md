@@ -50,3 +50,4 @@
 * Added postLogout hook: [owncloud/core#27048](https://github.com/owncloud/core/pull/27048)
 * New column in oc_jobs table to store last duration: [owncloud/core#27144](https://github.com/owncloud/core/pull/27144)
 * Ability to specify offset and limit when doing a REPORT query on a files endpoint: [owncloud/core#26507](https://github.com/owncloud/core/pull/26507)
+* Avatar API via WebDAV https://github.com/owncloud/core/pull/26872
