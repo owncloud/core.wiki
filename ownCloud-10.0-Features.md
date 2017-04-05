@@ -50,6 +50,7 @@
 ### For developers
 
 * Users from all user backends are now stored in a central account table, improves performance by reducing recurring backend traffic: [owncloud/core#23558](https://github.com/owncloud/core/issues/23558)
+* Added event whenever a user is enabled or disabled: [owncloud/core#23970](https://github.com/owncloud/core/issues/23970)
 * Added first login event: [owncloud/core#26206](https://github.com/owncloud/core/pull/26206)
 * Added postLogout hook: [owncloud/core#27048](https://github.com/owncloud/core/pull/27048)
 * New column in oc_jobs table to store last duration: [owncloud/core#27144](https://github.com/owncloud/core/pull/27144)
