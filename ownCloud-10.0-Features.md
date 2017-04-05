@@ -22,7 +22,6 @@
 ### User management
 
 * Ability to disable users in the users page (enable column first under cog icon) [owncloud/core#27333](https://github.com/owncloud/core/pull/27333)
-* Ability to disable users with the provisioning API [owncloud/core#27061](https://github.com/owncloud/core/issues/27061)
 * When changing personal email, an email confirmation is now sent [owncloud/core#7326](https://github.com/owncloud/core/issues/7326)
 * When password is changed through any means, the user will now receive an email [owncloud/core#27498](https://github.com/owncloud/core/pull/27498)
 
