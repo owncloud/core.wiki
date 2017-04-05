@@ -7,6 +7,7 @@
 * Admin page displays the output of the server's status.php: [owncloud/core#27238](https://github.com/owncloud/core/pull/27238)
 * Also allow using email address for password recovery: [owncloud/core#27168](https://github.com/owncloud/core/pull/27168)
 * Support Redis Cluster: [owncloud/core/26407](https://github.com/owncloud/core/pull/26407)
+* ownCloud log entry reorder [owncloud/core/27562](https://github.com/owncloud/core/pull/27562)
 
 ### Filesystem
 
