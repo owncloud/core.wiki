@@ -61,3 +61,4 @@
 * Improve return value support for two factor auth providers API - [owncloud/core#26593](https://github.com/owncloud/core/issues/26593)
 * Apps can now register Sabre plugins in info.xml: [owncloud/core#26195](https://github.com/owncloud/core/issues/26195)
 * REPORT method for files endpoint now allows searching for favorites: [owncloud/core#26099](https://github.com/owncloud/core/pull/26099)
+* Group backends can now return group display names (partial support, only used by sharing autocomplete): [owncloud/core#26750](https://github.com/owncloud/core/pull/26750)
