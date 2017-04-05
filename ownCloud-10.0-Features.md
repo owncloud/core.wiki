@@ -24,6 +24,7 @@
 * Ability to disable users in the users page (enable column first under cog icon) [owncloud/core#27333](https://github.com/owncloud/core/pull/27333)
 * When changing personal email, an email confirmation is now sent [owncloud/core#7326](https://github.com/owncloud/core/issues/7326)
 * When password is changed through any means, the user will now receive an email [owncloud/core#27498](https://github.com/owncloud/core/pull/27498)
+* Change user preferences through OCC [owncloud/core#24770](https://github.com/owncloud/core/issues/24770)
 
 ### External storage
 
@@ -53,3 +54,5 @@
 * New column in oc_jobs table to store last duration: [owncloud/core#27144](https://github.com/owncloud/core/pull/27144)
 * Ability to specify offset and limit when doing a REPORT query on a files endpoint: [owncloud/core#26507](https://github.com/owncloud/core/pull/26507)
 * Avatar API via WebDAV https://github.com/owncloud/core/pull/26872
+* Improve return value support for two factor auth providers API - [owncloud/core#26593](https://github.com/owncloud/core/issues/26593)
+* Apps can now register Sabre plugins in info.xml: [owncloud/core#26195](https://github.com/owncloud/core/issues/26195)
