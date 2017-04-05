@@ -19,6 +19,7 @@
 * Share Link can be copied to the clipboard [owncloud/core#25418](https://github.com/owncloud/core/pull/25418)
 * Display version sizes in versions panel [owncloud/core#26511](https://github.com/owncloud/core/pull/26511)
 * Transfer ownership now works for individual folders [owncloud/core#27343](https://github.com/owncloud/core/pull/27343)
+* Favorite star indicator now visible in the file lists related to sharing (ex: "Shared with you") [owncloud/core#19753](https://github.com/owncloud/core/issues/19753)
 
 ### User management
 
