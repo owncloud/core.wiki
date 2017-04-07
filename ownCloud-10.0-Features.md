@@ -42,6 +42,7 @@
 
 * Support for multiple link shares: [owncloud/core#27337](https://github.com/owncloud/core/pull/27337)
 * When a recipient moves a file or folder out of a received share, the owner now receives a backup in their trashbin: [owncloud/core#27042](https://github.com/owncloud/core/pull/27042)
+* User avatars now visible in sharing autocomplete dropdown: [owncloud/core#25976](https://github.com/owncloud/core/pull/25976)
 
 ### Minor changes
 
