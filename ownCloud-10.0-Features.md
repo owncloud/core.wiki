@@ -47,6 +47,7 @@
 ### Minor changes
 
 * status.php now returns whether an instance requires a DB update: [owncloud/core#26209](https://github.com/owncloud/core/pull/26209)
+* config option to hide server version in status.php [owncloud/core#27473](https://github.com/owncloud/core/pull/27473)
 * provisioning API now also returns the user's home path: [owncloud/core#26850](https://github.com/owncloud/core/issues/26850)
 * web updater shows link to changelog in admin page: [owncloud/core#26796](https://github.com/owncloud/core/issues/26796)
 
