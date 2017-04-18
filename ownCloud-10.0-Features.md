@@ -8,7 +8,7 @@
 * Also allow using email address for password recovery: [owncloud/core#27168](https://github.com/owncloud/core/pull/27168)
 * Support Redis Cluster: [owncloud/core/26407](https://github.com/owncloud/core/pull/26407)
 * ownCloud log entry reorder: [owncloud/core/27562](https://github.com/owncloud/core/pull/27562)
-* occ scanner optimized memory usage for large scans by using autocommits: [owncloud/core/27527] (https://github.com/owncloud/core/pull/27527)
+* occ scanner optimized memory usage for large scans by using autocommits: [owncloud/core/27527](https://github.com/owncloud/core/pull/27527)
 
 ### Filesystem
 
