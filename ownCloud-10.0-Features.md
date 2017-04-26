@@ -10,6 +10,7 @@
 * ownCloud log entry reorder: [owncloud/core#27562](https://github.com/owncloud/core/pull/27562)
 * ownCloud log file rules to split into separate files: [owncloud/core#27443](https://github.com/owncloud/core/pull/27443)
 * occ scanner optimized memory usage for large scans by using autocommits: [owncloud/core/27527](https://github.com/owncloud/core/pull/27527)
+* Third party apps are not disabled anymore when upgrading
 
 ### Filesystem
 
