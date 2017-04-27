@@ -15,7 +15,7 @@
 ### Filesystem
 
 * Ability to exclude folders from being processed, like snapshot folders: [owncloud/core#19235](https://github.com/owncloud/core/pull/19235)
-* Checksum is computed on the fly and verified: [owncloud/core#26655](https://github.com/owncloud/core/issues/26655)
+* Checksum is computed on the fly and verified: [owncloud/core#26655](https://github.com/owncloud/core/issues/26655) / [Technical Documentation](https://github.com/owncloud/documentation/issues/2964)
 
 ### Files App
 
