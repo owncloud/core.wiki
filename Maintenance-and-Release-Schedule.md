@@ -2,9 +2,9 @@
 
 version  | release date   | end of life | current version         | next version
 :-------:|---------------:|------------:|------------------------:|---------------------:
-**10.0** | 2017-04-27     | 2019-01     | **10.0.0** (2017-04-27) | *10.0.1 (2017-05-23)*
-**9.1**  | 2016-07-21     | 2018-02     | **9.1.5** (2017-04-18)  | *9.1.6 (2017-06-06)*
-**9.0**  | 2016-03-08     | 2017-10     | **9.0.9** (2017-04-18)  | *9.0.10 (2017-06-06)*
+**10.0** | 2017-04-27     | 2019-01     | **10.0.2** (2017-05-30) | *10.0.3 (2017-07-11)*
+**9.1**  | 2016-07-21     | 2018-02     | **9.1.6** (2017-05-30)  | *9.1.7 (2017-07-11)*
+**9.0**  | 2016-03-08     | 2017-10     | **9.0.10** (2017-05-30)  | *9.0.11 (2017-07-11)*
 **8.2**  | 2015-10-20     | 2017-05     | **8.2.11** (2017-04-18) | **End of Life**
 **8.1**  | 2015-07-07     | 2017-02     | **8.1.12** (2017-02-02) | **End of Life**
 **8.0**  | 2015-02-09     | 2016-10     | **8.0.16** (2016-11-08) | **End of Life**
@@ -17,15 +17,15 @@ version  | release date   | end of life | current version         | next version
 **2.0**  | 2011-10-11     | 2012-01     | *-*                     | **End of Life**
 **1.0**  | 2010-06-24     | 2011-10     | *-*                     | **End of Life**
 
-#### ownCloud 10.0.0
+#### ownCloud 10.1.0
 
 Version                     | Date
 ----------------------------|-----------
-beta (feature freeze)       | 2017-03-20
-rc1                         | 2017-04-18
-Final packages              | 2017-04-24
-Public announcement         | 2017-05-02
-10.0.1                      | 2017-05-23
+beta (feature freeze)       | TBA
+rc1                         | TBA
+Final packages              | TBA
+Public announcement         | TBA
+10.1.1                      | TBA
 
 * **Feature freeze** All new features have to be merged by then. Please submit your pull requests as soon as possible so that the reviewers have time to review and to give you feedback. I
 * **Beta release** Only important bugfixes are allowed from now on.
