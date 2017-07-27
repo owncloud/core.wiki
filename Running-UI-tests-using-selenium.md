@@ -2,7 +2,7 @@ There are integration tests using behat and selenium in /tests/ui
 
 Download Selenium standalone server jar from http://docs.seleniumhq.org/download/
 
-This tests were made to run using chrome webdriver at the moment of writing this wiki page.
+These tests were made to run using chrome webdriver at the moment of writing this wiki page.
 
 So you should have installed chrome browser and chromedriver. Download chrome from usual origins.
 
