@@ -40,9 +40,19 @@ Tested config:
 * Group Filter: not needed
 * Advanced -> Directory Settings -> User Display Name Field: `displayName` (camelCase ;))
 * Expert -> UUID Attribute for Users: `uid`
+* Expert -> Group-Member association: `memberUid` (without memberof) or `member` (with memberof)
 
 # How to login as LDAP user
 Every zombie has a user name (e.g. zombie294), which you can use to login on ownCloud. As password use the username. You can find all usernames with PHPLDAPAdmin
+
+## Creating/LoggingIn users
+
+```
+administration/ldap-testing/login-users.sh
+```
+
+WARNING:
+This will fail if **Expert -> UUID Attribute for Users: `uid`** setting is skipped during configuration
 
 # Happy Testing
 
