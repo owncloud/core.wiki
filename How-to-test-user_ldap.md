@@ -8,12 +8,24 @@ administration/ldap-testing/start.sh
 ```
 ## Fill the LDAP instance with a zombie army
 
-Run `batchCreateUsers.php` from the same folder in the `administration` repo.
+Run `administration/ldap-testing/batchCreateUsers.php` from the same folder in the `administration` repo.
 
 ```
-php administration/ldap-testing/batchCreateUsers.php
+cd administration/ldap-testing/
+php batchCreateUsers.php
 ```
 
+## Fill the LDAP instance with multiple zombie armies (groups) 
+
+Edit `administration/ldap-testing/config.php` with desired parameters
+
+Run `administration/ldap-testing/batchCreateUsersInGroups.php` from the same folder in the `administration` repo.
+
+```
+cd administration/ldap-testing/
+gedit config.php
+php batchCreateUsersInGroups.php
+```
 
 ## Setup ownCloud user_ldap
 
@@ -27,6 +39,7 @@ Tested config:
 * Login Filter: `LDAP Username` works (default value)
 * Group Filter: not needed
 * Advanced -> Directory Settings -> User Display Name Field: `displayName` (camelCase ;))
+* Expert -> UUID Attribute for Users: `uid`
 
 # How to login as LDAP user
 Every zombie has a user name (e.g. zombie294), which you can use to login on ownCloud. As password use the username. You can find all usernames with PHPLDAPAdmin
