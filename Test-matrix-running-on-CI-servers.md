@@ -19,6 +19,7 @@
 | UI tests chrome latest              | 5.6         | Postgres     | Travis    |
 | UI tests chrome latest - 1          | 5.6         | Postgres     | Travis    |
 | UI tests firefox 47                 | 5.6         | Postgres     | Travis    |
+| UI tests Microsoft Edge latest      | 5.6         | Postgres     | Travis    |
 | UI tests internet explorer 11       | 5.6         | Postgres     | Travis    |
 | litmus-v1                           | 5.6         | Postgres     | Travis    |
 | carddav                             | 5.6         | SQLite       | Travis    |
