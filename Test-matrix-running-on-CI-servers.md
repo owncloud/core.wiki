@@ -10,7 +10,7 @@ Testing suites running against core's master branch in the different CI suites.
 | Coverage                            | 7.1         | SQLite       | Drone     |
 | PHPUnit                             | 7.0         | MySQL 5.7    | Drone     |
 | PHPUnit                             | 7.0         | SQLite       | Jenkins   |
-| PHPUnit                             | 5.6         | Postgres 9.6 | Jenkins   |
+| PHPUnit                             | 5.6         | Postgres 9.4 | Jenkins   |
 | PHPUnit                             | 7.0         | Oracle       | Jenkins   |
 | Files external webdav               | 7.0         | SQLite       | Jenkins   |
 | Files external Samba                | 7.0         | SQLite       | Jenkins   |
