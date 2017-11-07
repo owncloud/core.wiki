@@ -1,3 +1,5 @@
+Testing suites running against core's master branch in the different CI suites.
+
 
 | Test suite                          | PHP Version | Database     | CI system |
 | ----------------------------------- | ----------- | ------------ | --------- |
