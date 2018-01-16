@@ -6,17 +6,20 @@ We will prefer students who have shown to have the skills needed to contribute t
 ## Project Ideas
 Here is a list of projects we suggest (GSoC projects are restricted to coding): 
 
-[**Ideas list for 2016**](https://github.com/owncloud/core/wiki/Google-Summer-of-Code#2016--current) (or you can pick a project from the list of [**ideas from previous years**](Project-ideas#wiki-coding))
+[**Ideas list for 2018**](https://github.com/owncloud/core/wiki/Google-Summer-of-Code#2018--current) (or you can pick a project from the list of [**ideas from previous years**](Project-ideas#wiki-coding))
 
-**__However, students are encouraged to come up with their own project ideas and discuss them with potential mentors. Please join us on IRC or on our [mailing list](https://mailman.owncloud.org/mailman/listinfo/devel) to discuss ideas.__**
+**__However, students are encouraged to come up with their own project ideas and discuss them with potential mentors. Please [join us on IRC](https://webchat.freenode.net/?channels=owncloud) or on our [mailing list](https://mailman.owncloud.org/mailman/listinfo/devel) to discuss ideas.__**
 
 ## ownCloud coordinators
 
 * Thomas Müller ([@DeepDiver1975](https://github.com/DeepDiver1975))
-* Stefan Kremer
+* Jonathan Kawohl ([@Kawohl](https://github.com/Kawohl))
 
-### 2017 (current)
-ownCloud has been accepted as project in GSOC 2017, some ideas which have mentors are:
+### 2018 (current)
+[_Coming Soon_](https://central.owncloud.org/t/about-the-gsoc-2018-category/10879)
+
+### 2017
+[ownCloud was accepted as project in GSOC 2017](https://summerofcode.withgoogle.com/archive/2017/organizations/5721528872206336/), some ideas which have mentors are:
 
 | Title | Description | Required knowledge | Difficulty level | Potential mentors |
 |-------|-------------|--------------------|------------------|-------------------|
@@ -28,6 +31,18 @@ ownCloud has been accepted as project in GSOC 2017, some ideas which have mentor
 | Security App | Addressing BruteForceAttacs, FileChanges on Core, 404 Detection, TOTP-MFA, Strong PW enforcement | PHP | :eight: | Peter |
 | iOS App improvements | integrate 3rd Party Password Managers | C++ | :five: | |
 
+### Selected Projects 
+
+| Student | Project | Mentor | Proposal |
+|---|---|---|---|
+|[Hemant Mann](https://github.com/Hemant-Mann)| https://github.com/owncloud/files_external_dropbox | [@butonic](https://github.com/butonic) | [_GSoC 2017 : DropBox V2 Integration_](https://central.owncloud.org/t/gsoc17-dropbox-v2-integration/5901) |
+|[Noveen Sachdeva](https://github.com/noveens)| https://github.com/noveens/js-owncloud-client | [@PVince81](https://github.com/PVince81) | [_GSoC 2017: ownCloud as a backend for web apps & JavaScript API client Library_](https://central.owncloud.org/t/gsoc17-owncloud-as-a-backend-for-web-apps-javascript-api-client-library) |
+|[Semih Serhat Karakaya](https://github.com/karakayasemi)| https://github.com/owncloud/security | [@DeepDiver1975](https://github.com/DeepDiver1975) | [_GSoC 2017: Security App_](https://central.owncloud.org/t/gsoc-2017-security-app/6426) |
+
+#### 🎞 Videos:
+
+- [#oCCon17 Semih & Noveen: Two ownCloud Google Summer of Code projects](https://youtu.be/pcAKB8-9pX0)
+- [#oCCon17 Hemant Mann: Dropbox APIv2](https://youtu.be/8p63-aLAOpg)
 
 ### 2016
 ownCloud has been accepted as project in GSOC 2016, some ideas which have mentors are:
