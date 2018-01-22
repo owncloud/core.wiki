@@ -18,6 +18,10 @@ Here is a list of projects we suggest (GSoC projects are restricted to coding):
 ### 2018 (current)
 [_Coming Soon_](https://central.owncloud.org/t/about-the-gsoc-2018-category/10879)
 
+| Title | Description | Required knowledge | Difficulty level | Potential mentors |
+|-------|-------------|--------------------|------------------|-------------------|
+| [Automating ownCloud's Screenshots](https://central.owncloud.org/t/gsoc18-project-proposal-automating-ownclouds-screenshots-with-puppeteer/11443) | [Project draft on Central]() | Docker, nodeJS, Scripting | :seven: | [Samuel Alfageme](https://github.com/SamuAlfageme) |
+
 ### 2017
 [ownCloud was accepted as project in GSOC 2017](https://summerofcode.withgoogle.com/archive/2017/organizations/5721528872206336/), some ideas which have mentors are:
 
