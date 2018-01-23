@@ -19,8 +19,13 @@ Here is a list of projects we suggest (GSoC projects are restricted to coding):
 [_Coming Soon_](https://central.owncloud.org/t/about-the-gsoc-2018-category/10879)
 
 | Title | Description | Required knowledge | Difficulty level | Potential mentors |
-|-------|-------------|--------------------|------------------|-------------------|
+|-------|-------------|--------------------|:----------------:|-------------------|
 | Automating ownCloud's Screenshots with [Puppeteer](https://github.com/GoogleChrome/puppeteer) | [Project draft on Central](https://central.owncloud.org/t/gsoc18-project-proposal-automating-ownclouds-screenshots-with-puppeteer/11443) | Docker, nodeJS, Scripting | :seven: | [Samuel Alfageme](https://github.com/SamuAlfageme) |
+| S3 integration as secondary storage | [Project draft on Central](https://central.owncloud.org/t/gsoc18-project-proposal-s3-integration-as-secondary-storage/11444) | | PHP, ObjectStorage, FS | [Thomas Müller](https://github.com/DeepDiver1975) |
+| Linux desktop integrations | [Project draft on Central](https://central.owncloud.org/t/gsoc18-project-proposal-linux-desktop-integrations/11454) | :six: | C++ | |
+| Advanced setup checks / hardening | [Project draft on Central](https://central.owncloud.org/t/gsoc18-project-proposal-advanced-setup-checks-hardening/11457) | | PHP, Scripting, Security | |
+| Screenshot sharing tool | [Project draft on Central](https://central.owncloud.org/t/gsoc-18-project-proposal-screenshot-sharing-tool/11473) | C++ | :seven: | |
+| Wordpress-ownCloud implementation | [Project draft on Central](https://central.owncloud.org/t/gsoc18-project-proposal-wordpress-owncloud-implementation/11477) | PHP, JS | | [Florian Lenz](https://github.com/hurradieweltgehtunter)|
 
 ### 2017
 [ownCloud was accepted as project in GSOC 2017](https://summerofcode.withgoogle.com/archive/2017/organizations/5721528872206336/), some ideas which have mentors are:
