@@ -26,6 +26,7 @@ Here is a list of projects we suggest (GSoC projects are restricted to coding):
 | Advanced setup checks / hardening | [Project draft](https://central.owncloud.org/t/gsoc18-project-proposal-advanced-setup-checks-hardening/11457) | PHP, Scripting, Security |  | |
 | Screenshot sharing tool | [Project draft](https://central.owncloud.org/t/gsoc-18-project-proposal-screenshot-sharing-tool/11473) | C++ | :seven: | |
 | Wordpress-ownCloud implementation | [Project draft](https://central.owncloud.org/t/gsoc18-project-proposal-wordpress-owncloud-implementation/11477) | PHP, JS | | [Florian Lenz](https://github.com/hurradieweltgehtunter)|
+| Integrate document scanner in Android app | [Project draft](https://central.owncloud.org/t/gsoc-18-project-proposal-integrate-document-scanner-in-android-app) | Java, Android | | [David González](https://github.com/davigonz)|
 
 ### 2017
 [ownCloud was accepted as project in GSOC 2017](https://summerofcode.withgoogle.com/archive/2017/organizations/5721528872206336/), some ideas which have mentors are:
