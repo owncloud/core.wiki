@@ -1,3 +1,5 @@
+![owncloudGSoC](https://imgur.com/Of8FMMl.png)
+
 Check the [offical GSoC](https://summerofcode.withgoogle.com/) page for general information such as schedule and requirement to participate in the program.
 
 ## Tips
