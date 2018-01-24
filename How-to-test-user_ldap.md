@@ -45,14 +45,19 @@ Tested config:
 # How to login as LDAP user
 Every zombie has a user name (e.g. zombie294), which you can use to login on ownCloud. As password use the username. You can find all usernames with PHPLDAPAdmin
 
-## Creating/LoggingIn users
+## Creating/LoggingIn users - OCC Command Sync
+
+After users and group are created using one of batchCreate* scripts, one can sync them to the system
 
 ```
-administration/ldap-testing/login-users.sh
+php occ user:sync "OCA\User_LDAP\User_Proxy"
+```
+
+```
+php occ group:sync "OCA\User_LDAP\Group_Proxy"
 ```
 
 WARNING:
 This will fail if **Expert -> UUID Attribute for Users: `uid`** setting is skipped during configuration
 
 # Happy Testing
-
