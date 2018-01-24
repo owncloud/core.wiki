@@ -47,6 +47,14 @@ Every zombie has a user name (e.g. zombie294), which you can use to login on own
 
 ## Creating/LoggingIn users - OCC Command Sync
 
+**WARNING:**
+
+This will fail if **Expert -> UUID Attribute for Users: `uid`** setting is skipped during configuration
+
+This will fail if **Expert -> Group-Member association: `memberUid` (without memberof) or `member` (with memberof)** setting is skipped during configuration or wrong
+
+----------
+
 After users and group are created using one of batchCreate* scripts, one can sync them to the system
 
 ```
@@ -57,7 +65,9 @@ php occ user:sync "OCA\User_LDAP\User_Proxy"
 php occ group:sync "OCA\User_LDAP\Group_Proxy"
 ```
 
-WARNING:
-This will fail if **Expert -> UUID Attribute for Users: `uid`** setting is skipped during configuration
+To test with xdebug use e.g.
+```
+php -dxdebug.remote_autostart=On occ group:sync "OCA\User_LDAP\Group_Proxy"
+```
 
 # Happy Testing
