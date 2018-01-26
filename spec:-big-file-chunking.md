@@ -1,3 +1,6 @@
+> ⚠ **Deprecated in favor of https://dragotin.wordpress.com/2015/06/22/owncloud-chunking-ng/ which was added with https://github.com/owncloud/core/pull/20118** ⚠
+
+
 The ownCloud custom file chunking algorithm that is used to upload big files via WebDAV. This is implemented in ownCloud 4.5 and higher:
 
 - Someone want´s to upload a big file for example `big.mpg`
