@@ -61,6 +61,12 @@ After users and group are created using one of batchCreate* scripts, one can syn
 php occ user:sync "OCA\User_LDAP\User_Proxy"
 ```
 
+```
+php occ group:sync "OCA\User_LDAP\Group_Proxy"
+```
+
+If you dont see memberships, please check that you have correctly set Group-Member association in Advanced settings. 
+
 To test with xdebug use e.g.
 ```
 php -dxdebug.remote_autostart=On occ group:sync "OCA\User_LDAP\Group_Proxy"
