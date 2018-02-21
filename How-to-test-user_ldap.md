@@ -6,18 +6,10 @@ Clone [administration](https://github.com/owncloud/administration) repo and run 
 git clone https://github.com/owncloud/administration
 administration/ldap-testing/start.sh
 ```
-## Fill the LDAP instance with a zombie army
-
-Run `administration/ldap-testing/batchCreateUsers.php` from the same folder in the `administration` repo.
-
-```
-cd administration/ldap-testing/
-php batchCreateUsers.php
-```
 
 ## Fill the LDAP instance with multiple zombie armies (groups) 
 
-Edit `administration/ldap-testing/config.php` with desired parameters
+Edit `administration/ldap-testing/config.php` with desired parameters, but you can leave it default
 
 Run `administration/ldap-testing/batchCreateUsersInGroups.php` from the same folder in the `administration` repo.
 
@@ -25,6 +17,15 @@ Run `administration/ldap-testing/batchCreateUsersInGroups.php` from the same fol
 cd administration/ldap-testing/
 gedit config.php
 php batchCreateUsersInGroups.php
+```
+
+## Fill the LDAP instance with a zombie army
+
+Run `administration/ldap-testing/batchCreateUsers.php` from the same folder in the `administration` repo.
+
+```
+cd administration/ldap-testing/
+php batchCreateUsers.php
 ```
 
 ## Setup ownCloud user_ldap
