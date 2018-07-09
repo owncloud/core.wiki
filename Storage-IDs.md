@@ -6,7 +6,7 @@ The current database can hold different types of storages this text should expla
 
 ### local::
 
-Storage IDs that start with `local::` describe paths on the local filesystem. They contain a absolute path to the folder they describe. There is one special storage here. It is a storage with the path of the data directory. If the datadirectory is set as `/path/to/data/dir` there will be following storage present: `local::/path/to/data/dir`. If you use the files_external you could also mount local folder into your ownCloud. In this case also a `local::` storage is created.
+Storage IDs that start with `local::` describe paths on the local filesystem. They contain an absolute path to the folder they describe. There is one special storage here, it is a storage with the path of the data directory. If the data directory is set as `/path/to/data/dir`, the following storage will be present: `local::/path/to/data/dir`. If you use the `files_external` app, you could also mount local folder into your ownCloud. In this case also a `local::` storage is created.
 
 ### home::
 
