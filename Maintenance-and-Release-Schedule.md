@@ -2,7 +2,7 @@
 
 version  | release date   | end of life | current version         | next version
 :-------:|---------------:|------------:|------------------------:|---------------------:
-**10.0** | 2017-04-27     | (LTS) 2020-05     | **10.0.10** (2018-09-18) | *10.1.0 (2018-12)*
+**10**   | 2017-04-27     | (LTS) 2020-05 | **10.1.0** (2019-02-07) | *10.2.0 (2019-03)*
 **9.1**  | 2016-07-21     | 2018-02     | 9.1.8 (2018-03-14)  | **End of Life**
 **9.0**  | 2016-03-08     | 2017-10     | 9.0.11 (2017-12-05)  | **End of Life**
 **8.2**  | 2015-10-20     | 2017-05     | 8.2.11 (2017-04-18) | **End of Life**
@@ -32,11 +32,15 @@ beta (feature freeze)       | TBA
 rc1                         | TBA
 Final packages              | TBA
 Public announcement         | TBA
-10.1.1                      | TBA
+11.0.0                      | TBA
 
 * **Feature freeze** All new features have to be merged by then. Please submit your pull requests as soon as possible so that the reviewers have time to review and to give you feedback. I
 * **Beta release** Only important bugfixes are allowed from now on.
 * **RC release** Only showstopper bugfixes are allowed from now on. stable branches are created.
+
+## Semver
+
+Starting with ownCloud 10.1, the project will be using [Semantic Versioning](https://semver.org/) for the core platform and apps. This means that ownCloud 10.1 is the next iteration after 10.0.10. See the [blog post](https://owncloud.org/news/switching-owncloud-to-semantic-versioning-semver/) for details.
 
 ## Releases
 
