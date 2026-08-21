@@ -1,8 +1,9 @@
 ## Overview
 
-version  | release date   | end of life | current version         | next version
-:-------:|---------------:|------------:|------------------------:|---------------------:
-**10**   | 2017-04-27     | TBA | **10.15.0** (2024-08-05) | **10.15.1** (2024-XX)
+version  | release date   | end of life           | current version          | next version
+:-------:|---------------:|:---------------------:|-------------------------:|---------------------:
+**11**   | 2026-07-30     | *maintained, EOL TBA* | **11.0.0** (2026-07-30)  | **11.0.1** (TBA)
+**10**   | 2017-04-27     | 2027-01               | **10.16.4** (2026-07-29) | **10.16.5** (TBA)
 **9.1**  | 2016-07-21     | 2018-02     | 9.1.8 (2018-03-14)  | **End of Life**
 **9.0**  | 2016-03-08     | 2017-10     | 9.0.11 (2017-12-05)  | **End of Life**
 **8.2**  | 2015-10-20     | 2017-05     | 8.2.11 (2017-04-18) | **End of Life**
@@ -17,28 +18,19 @@ version  | release date   | end of life | current version         | next version
 **2.0**  | 2011-10-11     | 2012-01     | *-*                     | **End of Life**
 **1.0**  | 2010-06-24     | 2011-10     | *-*                     | **End of Life**
 
+Release dates above are the dates recorded in
+[`CHANGELOG.md`](https://github.com/owncloud/core/blob/master/CHANGELOG.md).
+Please take the date from there when updating this page — not the date you
+happen to edit the wiki.
+
 ---
 
-## The information below is outdated and waiting for a rework.
+## Release milestones
 
-
-
-
-#### ownCloud 11.0.0
-
-Version                     | Date
-----------------------------|-----------
-beta (feature freeze)       | TBA
-rc1                         | TBA
-Final packages              | TBA
-Public announcement         | TBA
-11.0.0                      | TBA
-
-* **Feature freeze** All new features have to be merged by then. Please submit your pull requests as soon as possible so that the reviewers have time to review and to give you feedback. I
+* **Feature freeze** All new features have to be merged by then. Please submit your pull requests as soon as possible so that the reviewers have time to review and to give you feedback.
 * **Beta release** Only important bugfixes are allowed from now on.
-* **RC release** Only showstopper bugfixes are allowed from now on. stable branches are created.
+* **RC release** Only showstopper bugfixes are allowed from now on. Stable branches are created.
 
 ## Semver
 
 Starting with ownCloud 10.1, the project will be using [Semantic Versioning](https://semver.org/) for the core platform and apps. This means that ownCloud 10.1 is the next iteration after 10.0.10. See the [blog post](https://owncloud.org/news/switching-owncloud-to-semantic-versioning-semver/) for details.
-
